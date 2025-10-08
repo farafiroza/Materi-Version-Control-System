@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="#dasar-teori">1. Dasar Teori</a>
+        <a href="#instalasi-git">2. Instalasi Git</a>
+        <a href="#registrasi-github">3. Registrasi Github</a>
+        <a href="#perintah-dasar">4. Perintah Dasar Pada Git</a>
+        <a href="#fork">5. Fork</a>
+        <a href="#github-pages">6. Github Pages</a>
+    </nav>
+
+<main>
+    <h1>Version Control System (VCS)</h1>
+    <img src="images1.png" alt="">
+    <section id="dasar-teori">
+        <h2>1. Dasar Teori</h2>
+        <ol type="a">
+            <li>Version Control System
+                <p> 
+                    Version Control System atau source code management adalah sistem yang mengelola perubahan perubahan dari sebuah dokumen program computer, 
+                    website dan kumpulan informasi lain. Karena sistem ini merekam perubahan yang terjadi pada sebuah dokumen atau sekumpulan dokumen 
+                    dari waktu ke waktu maka dimungkinkan untuk kembali ke versi tertentu di kemudian hari.
+                </p>
+                <ul>
+                    <li>
+                        Local Version Control System
+                        <p> 
+                            Metode version-control yang digunakan oleh banyak orang adalah menyalin 
+                            dokumen ke folder lain. Pendekatan ini sangat umum karena sangat 
+                            sederhana, tetapi juga sangat rentan terjadi kesalahan. Sangatlah mudah 
+                            untuk lupa folder mana yang sedang digunakan dan secara tidak sengaja 
+                            menulis ke dokumen yang salah atau menyalin dokumen yang tidak 
+                            dimaksudkan. Untuk menyelesaikan masalah ini, programmer zaman dulu 
+                            mengembangkan local VCSs yang memiliki sebuah database sederhana yang 
+                            *menyimpan seluruh perubahan terhadap dokumen dalam revision control. 
+                        </p>
+                    </li>
+                    <li>
+                        Centralized Version Control System
+                        <p> 
+                            Masalah besar lainnya yang orang-orang temui adalah mereka perlu 
+                            berkolaborasi untuk mengembangkan sebuah sistem. Untuk menangani 
+                            masalah ini, Centralized Version Control System dikembangkan. Sistem ini  
+                            memiliki sebuah server tunggal yang berisi seluruh versi dari dokumen, dan 
+                            sejumlah orang yang mengunduh dokumen dari tersebut. 
+                            Sistem ini menawarkan berbagai kelebihan, khususnya jika dibandingkan 
+                            lokal Version Control System. Misalnya, semua orang tahu hingga batas 
+                            tertentu apa yang orang lain lakukan dalam proyek. Akan tetapi, sistem ini juga 
+                            memiliki kekurangan yang besar. Jika server mati dalam beberapa jam, maka 
+                            pada jam-jam tersebut orang-orang tidak bisa berkolaborasi ataupun 
+                            menyimpan perubahan yang telah dikerjakan. Jika hard disk dari database 
+                            sentral corrupt dan tidak ada cadangan yang disimpan, maka seluruh hal yang 
+                            dikerjakan akan hilang, kecuali rekaman Tunggal yang dimiliki secara lokal.   
+                        </p>
+                    </li>
+                    <li>
+                        Distributed Version Control System (DVCS)
+                        <p> 
+                            Dalam DVCS (seperti Git, Mercurial, atau Darcs), klien tidak hanya 
+                            mengunduh salinan terbaru dari dokumen; melainkan, menyalin seluruh 
+                            repositori, termasuk riwayat lengkapnya. Oleh karena itu, jika server mati dan 
+                            sistem-sistem ini berkolaborasi melalui server tersebut, repositori klien mana 
+                            pun dapat disalin kembali ke server untuk memulihkannya. Setiap klon adalah 
+                            cadangan lengkap dari semua data. Selain itu, banyak sistem ini mampu menangani beberapa repositori jarak jauh 
+                            dengan baik, sehingga dapat berkolaborasi dengan kelompok orang yang 
+                            berbeda secara bersamaan dalam proyek yang sama.
+                        </p>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                Git
+                <p> Git adalah distributed version control software system yang mampu menangani 
+                    perubahan dari source code atau data. Git sering digunakan untuk mengontrol 
+                    source code oleh programmers yang secara berkolaborasi mengembangkan 
+                    sistem.Terdapat tiga keadaan utama terkait keberadaan file: modified, staging, 
+                    committed. 
+                    <ul>
+                        <li>
+                            modified artinya berkas telah diubah namun belum men-commit-nya 
+                            ke database 
+                        </li>
+                        <li>
+                            staging artinya file yang diubah pada versi saat ini telah ditandai untuk 
+                            direkam pada commit selanjutnya 
+                        </li>
+                        <li>
+                            committed artinya data telah secara aman disimpan 
+                            di lokal database 
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                Github
+                <p> 
+                    Github adalah sebuah platform yang memungkinkan developer untuk membuat, 
+                    menyimpan, mengatur serta membagikan kode yang dibuat. Github 
+                    menggunakan git untuk menyediakan distributed version control dan github 
+                    sendiri menyediakan kontrol akses, tracking bug, software feature request, task 
+                    management, continues integration serta wikis untuk setiap proyeknya. 
+                </p>
+            </li>
+        </ol>
+    </section>
+    <section id="instalasi-git">
+            <h2>
+                2. Instalasi Git
+            </h2>
+            <ul>
+                <li>
+                    Buka tautan 
+                    <a href="https://git-scm.com/downloads"> 
+                    https://git-scm.com/downloads
+                </li>
+                </a>
+                <li>
+                    Unduh git sesuai sistem operasi, jika menggunakan sistem operasi windows, klik 
+                    tombol “Download for Windows”
+                </li>
+                <li>
+                    Selanjutnya, akan terbuka halaman seperti di bawah, lalu klik “Click here to 
+                    download” 
+                </li>
+                <li>
+                    Tunggu hingga file selesai diunduh 
+                </li>
+                <li>
+                    Buka file yang telah diunduh  
+                </li>
+                <li>
+                    Berikut tampilan saat pertama kali dibuka, 
+                    lalu klik next  
+                </li>
+                <li>
+                    ilih komponen yang ingin di-install, 
+                    setelah itu klik next
+                </li>
+                <li>
+                    Berikutnya, pilih default editor sesuai preferensi pribadi, dalam modul ini akan 
+                    digunakan Visual Studio Code sebagai default editor untuk git, lalu klik next 
+                </li>
+                <li>
+                    Tentukan nama untuk default branch, jika memilih opsi pertama default branch 
+                    adalah master, jika ingin custom nama untuk default branch, pilih opsi dua dan 
+                    masukan nama yang diinginkan, setelah itu klik next 
+                </li>
+                <li>
+                    Selanjutnya, langkah ini bertujuan untuk menentukan tempat untuk dapat 
+                    mengakses perintah git, pilih saja opsi kedua, lalu klik next
+                </li>
+                <li>
+                    Untuk langkah-langkah berikutnya, 
+                    biarkan saja default, lalu klik next dan instal
+                </li>
+                <li>
+                    Tunggu hingga instalasi selesai 
+                </li>
+                <li>
+                    Untuk memastikan bahwa git sudah terinstal, buka command prompt lalu ketik 
+                    perintah   git -v, apabila menghasilkan git diikuti dengan versinya maka git telah 
+                    berhasil di-install 
+                </li>
+                <li>
+                    Setelah itu, kita perlu melakukan konfigurasi identitas pengguna. Informasi ini 
+                    akan disimpan pada setiap commit yang kita buat, sehingga bisa diketahui siapa 
+                    yang melakukan perubahan pada kode. 
+                    Gunakan perintah berikut untuk mengatur nama dan email global di Git: 
+                    git config -g user.name "username"
+                    git config -g iser.email "email"
+                </li>
+            </ul>
+    </section>
+    
+    <section id="registrasi-github">
+        <h2>3. Registrasi Github</h2>
+        <ul>
+            <li>
+                Buka tautan 
+                <a href="https://git-scm.com/downloads"> 
+                https://git-scm.com/downloads
+            </li>
+            </a>
+            <li>
+                Unduh git sesuai sistem operasi, jika menggunakan sistem operasi windows, klik 
+                tombol “Download for Windows”
+            </li>
+            <li>
+                Selanjutnya, akan terbuka halaman seperti di bawah, lalu klik “Click here to 
+                download” 
+            </li>
+            <li>
+                Tunggu hingga file selesai diunduh 
+            </li>
+            <li>
+                Buka file yang telah diunduh  
+            </li>
+            <li>
+                Berikut tampilan saat pertama kali dibuka, 
+                lalu klik next  
+            </li>
+            <li>
+                ilih komponen yang ingin di-install, 
+                setelah itu klik next
+            </li>
+            <li>
+                Berikutnya, pilih default editor sesuai preferensi pribadi, dalam modul ini akan 
+                digunakan Visual Studio Code sebagai default editor untuk git, lalu klik next 
+            </li>
+            <li>
+                Tentukan nama untuk default branch, jika memilih opsi pertama default branch 
+                adalah master, jika ingin custom nama untuk default branch, pilih opsi dua dan 
+                masukan nama yang diinginkan, setelah itu klik next 
+            </li>
+            <li>
+                Selanjutnya, langkah ini bertujuan untuk menentukan tempat untuk dapat 
+                mengakses perintah git, pilih saja opsi kedua, lalu klik next
+            </li>
+            <li>
+                Untuk langkah-langkah berikutnya, 
+                biarkan saja default, lalu klik next dan instal
+            </li>
+            <li>
+                Tunggu hingga instalasi selesai 
+            </li>
+            <li>
+                Untuk memastikan bahwa git sudah terinstal, buka command prompt lalu ketik 
+                perintah   git -v, apabila menghasilkan git diikuti dengan versinya maka git telah 
+                berhasil di-install 
+            </li>
+            <li>
+                Setelah itu, kita perlu melakukan konfigurasi identitas pengguna. Informasi ini 
+                akan disimpan pada setiap commit yang kita buat, sehingga bisa diketahui siapa 
+                yang melakukan perubahan pada kode. 
+                Gunakan perintah berikut untuk mengatur nama dan email global di Git: 
+                git config -g user.name "username"
+                git config -g iser.email "email"
+            </li>
+
+        </ul>
+    </section>
+
+    <section id="perintah-dasar">
+        <h2>4. Perintah Dasar Pada Git</h2>
+        <ul>
+            <li>
+                Buka situs 
+                <a href="github.com"> github.com </a> 
+            </li>
+            <li>
+                klik tombol “Sign Up” yang ada 
+                dipojok kanan atas untuk mendaftar akun 
+            </li>
+            <li>
+                Register dapat dilakukan dengan menggunakan akun google atau secara manual 
+                dengan mengisi seluruh data yang dibutuhkan, lalu klik tombol “Create account”
+            </li>
+            <li>
+                Lakukan verifikasi dengan menyelesaikan captcha 
+            </li>
+            <li>
+                Selanjutnya, cek email yang didaftarkan dan masukkan kode yang dikirimkan oleh 
+                github lalu klik tombol “Continue”  
+            </li>
+            <li>
+                Apabila berhasil, akan diarahkan ke halaman dashboard 
+            </li>
+        </ul>
+    </section>
+
+    <section id="4.Perintah Dasar Pada Git">
+        <h2>
+            4. Perintah Dasar Pada Git
+        </h2>
+        <ol type="a">
+            <li>
+                Git Init
+                <p>
+                    Git init berfungsi untuk membuat repository kosong yang baru atau mengubah 
+                    folder yang telah ada menjadi sebuah git repository. 
+                </p>
+            </li>
+            <li>
+                Git Add
+                <p>
+                    Git add berfungsi untuk menambahkan dan mendata perubahan yang terjadi ke 
+                    staging area, perubahan-perubahan yang sudah di-add inilah yang nantinya 
+                    direkam pada saat commit dilakukan.
+                    <br>
+                    git add . ➔ untuk menandai seluruh perubahan yang terjadi pada repo. 
+                </p>
+            </li>
+            <li>
+                Git Status
+                <p>
+                    Git status digunakan untuk mengecek daftar perubahan yang terjadi, baik yang 
+                    sudah ditandai artinya sudah ditambahkan ke staging area melalui perintah git 
+                    add ataupun yang belum. 
+                </p>
+            </li>
+            <li>
+                Git Restore
+                <p>
+                    Git restore digunakan untuk menghapus perubahan yang telah dilakukan.  
+                    <br>
+                    git restore . ➔ untuk menghapus seluruh perubahan yang telah dilakukan pada 
+                    semua file yang dimodifikasi.
+                    <br>
+                    git restore namaFile.ekstensi ➔ untuk menghapus perubahan pada file tertentu
+                    <br>
+                    Selain itu, git restore juga dapat menarik file yang telah masuk ke staging area 
+                    sehingga perubahannya tidak akan direkam ketika commit dilakukan.
+                    Perintah tersebut akan menarik seluruh file dari staging area, jika hanya ingin 
+                    menarik file tertentu dari staging area maka ganti tanda . (titik) dengan nama file 
+                    yang dimaksud.  
+                </p>
+            </li>
+            <li>
+                Git Commit
+                <p>
+                    Git commit berfungsi untuk menyimpan seluruh perubahan yang ada pada staging 
+                    area. Pesan commit sebaiknya berisi penjelasan singkat mengenai perubahan yang 
+                    dilakukan.  
+                </p>
+            </li>
+            <li>
+                Git Log
+                <p>
+                    Git log digunakan untuk menampilkan daftar commit yang telah dilakukan pada 
+                    repository. yang ditampilkan adalah id commit berupa sebuah hash 
+                    dan berwarna kuning, lalu yang berada di dalam kurung adalah branch tempat 
+                    commit dilakukan, selanjutnya ada author (orang yang melakukan commit), lalu 
+                    ada date yang berisi data waktu commit tersebut dilakukan dan terakhir ada 
+                    pesan commit "update hello.txt". 
+                </p>
+            </li>
+            <li>
+                Git checkout
+                <p>
+                    Git checkout berfungsi untuk beralih ke branch atau commit tertentu.  
+                    Untuk beralih ke branch tertentu gunakan perintah:
+                    <br>
+                    <ul>
+                        <li>
+                            git checkout namaBranch  
+                        </li>
+                    </ul>
+                    
+                    <br>
+                    Untuk beralih ke commit tertentu gunakan perintah:
+                    <br>
+                    <ul>
+                        <li>
+                            git checkout idCommit
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                Git Branch
+                <p>
+                    Setiap repository setidaknya mempunyai sebuah cabang yang merupakan cabang 
+                    utama biasanya bernama main atau master, kita bisa membuat cabang 
+                    tambahan dari cabang utama ini untuk mengembangkan fitur baru, memperbaiki 
+                    bug, atau melakukan pekerjaan terpisah tanpa memengaruhi kode di cabang 
+                    utama. Perintah untuk melihat branch yang ada pada repository yaitu:
+                    <br>
+                    <ul>
+                        <li>
+                            git branch -a 
+                        </li>
+                    </ul>
+                    <br>
+                    Untuk membuat branch baru dapat menggunakan perintah:  
+                    <br>
+                    <ul>
+                        <li>
+                            git branch namaBranch
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                Git Merge 
+                <p>
+                    Git merge digunakan untuk menggabungkan branch, 
+                    dapat dilakukan dengan perintah:
+                    <br>
+                    <ul>
+                        <li>
+                            git merge namaBranch
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                Git Push 
+                <p>
+                    Git push berfungsi untuk mengirim perubahan berupa commit yang dilakukan ke 
+                    remote repository. Sebelum bisa melakukan push, kita harus mengatur alamat 
+                    tujuan remote repository, cara untuk menambahkannya adalah:
+                    <br>
+                    <ul>
+                        <li>
+                            hot add remote origin
+                            https://github.com/username/name_repo.git
+                        </li>
+                    </ul>
+                    <br>
+                    Setelah menambahkan alamat remote repository barulah push dapat 
+                    dilakukan dengan:
+                    <br>
+                    <ul>
+                        <li>
+                            git push origin
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                Git Pull 
+                <p>
+                    Git pull merupakan kebalikan daripada git push, fungsinya adalah untuk 
+                    mengambil perubahan dari remote repository dan biasanya digunakan untuk 
+                    menggabungkan perubahan dari remote repository ke dalam repository lokal. 
+                    Sebelum bisa melakukan pull, repository lokal harus telah terhubung dengan 
+                    remote repository-nya. 
+                    <br>
+                    Untuk mengecek remote repository yang terhubung gunakan perintah: 
+                    <br>
+                    <ul>
+                        <li>
+                            git remote -v
+                        </li>
+                    </ul>
+                    <br>
+                    Selanjutnya, untuk melakukan pull gunakan perintah:
+                    <br>
+                    <ul>
+                        <li>
+                            git pull origin
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                Git Fetch 
+                <p>
+                    Git fetch memiliki fungsi yang mirip dengan git pull namun perintah ini hanya 
+                    mengambil perubahan dari remote repository tanpa menggabungkannya 
+                    Sama halnya dengan push dan pull, sebelum bisa menggunakan perintah fetch, 
+                    kita harus terhubung terlebih dahulu dengan remote repository-nya. Berikut cara 
+                    menggunakan perintah fetch:
+                    <br>
+                    <ul>
+                        <li>
+                            git fetch 
+                        </li>
+                    </ul>
+                    <br>
+                    Untuk membuat branch baru dapat menggunakan perintah:
+                    <br>
+                    <ul>
+                        <li>
+                            git branch namaBranch
+                        </li>
+                    </ul>
+                </p>
+            </li>
+            <li>
+                Git Clone 
+                <p>
+                    Git clone berfungsi untuk menyalin remote repository milik pribadi maupun milik 
+                    orang lain (selama repository yang dimaksud public) ke komputer yang 
+                    menjalankan perintah tersebut dan akan tersimpan secara lokal. Cara untuk 
+                    melakukan clone adalah dengan menjalankan perintah 
+                    <br>
+                    <ul>
+                        <li>
+                            git clone alamatRepo
+                        </li>
+                    </ul>
+                </p>
+            </li>
+        </ol>
+    </section>
+
+    <section id="fork">
+        <h2>5. Fork</h2>
+        <p>
+            Fork adalah membuat salinan dari repository orang lain ke akun github kita. Hal ini 
+            biasanya dilakukan jika tidak memiliki akses untuk push ke repository asli namun 
+            ingin melakukan kontribusi dengan pull request (PR). 
+            Cara melakukan fork:  
+            <ol type="a">
+                <li>
+                    Buka repository yang ingin difork
+                </li>
+                <li>
+                    Klik tombol "fork"
+                </li>
+                <li>
+                    Maka akan terbuka halaman berjudul “Create a new fork”, isi 
+                    data yang dibutuhkan. Jika sudah sesuai, klik tombol “Create fork”. 
+                </li>
+                <li>
+                    Setelah itu, repository tersebut akan tersalin di akun github kita dan kita bisa men
+                    clone nya untuk diedit secara lokal 
+                </li>
+                <li>
+                    Agar repository lokal dapat mengambil kode terbaru dari repository asli 
+                    tambahkan remote link ke repository asli, caranya sebagai berikut:
+                    <br>
+                    <ul>
+                        <li>
+                            git remote add upstream alamatRepoAsli
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    Untuk mengambil update terbaru dari repository asli, gunakan perintah:
+                    <br>
+                    <ul>
+                        <li>
+                            git pull upstream
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                 Penambahan atau perubahan biasanya dilakukan pada branch baru    
+                </li>
+                <li>
+                    Untuk berkontribusi pada repository asli, dapat dilakukan dengan pull request, 
+                    caranya dengan push perubahan yang dibuat, lalu buka Salinan repo pada github 
+                    kita, maka akan muncul tombol compare and pull request, klik tombol tersebut 
+                </li>
+                <li>
+                    Saat tombol “Compare & pull request” diklik maka akan diarahkan ke halaman 
+                    Open a pull request. Masukkan judul pull request dan deskripsi(optional), setelah 
+                    itu silakan klik Create pull request. 
+                </li>
+            </ol>
+        </p>
+    </section>
+    
+    <section id="github-pages">
+        <h2>6. Github Pages</h2>
+        </h2>
+        <p>
+            GitHub Pages adalah layanan gratis dari GitHub untuk mempublikasikan halaman 
+            web langsung dari repository. Biasanya dipakai untuk portofolio, dokumentasi 
+            proyek, atau tugas kuliah. 
+            <br>
+            Langkah-langkah mengaktifkan github pages: 
+            <br>
+            <ol type="1">
+                <li>
+                    Masuk ke repository GitHub.
+                </li>
+                <li>
+                    Klik tab Settings (kanan atas)
+                </li>
+                <li>
+                    Scroll kebawah, cari bagian Pages
+                </li>
+                <li>
+                    Pada Source, pilih Branch: main dan Folder: / (root)
+                </li>
+                <li>
+                    Klik Save
+                </li>
+                <li>
+                    Tunggu sekitar 1-2 menit, nanti muncul link GitHub Pages 
+                </li>
+                <li>
+                    Buka link tersebut di browser untuk cek hasilnya. 
+                </li>
+            </ol>  
+        </p>
+
+    </section>
+</main>  
+</body>
+</html>
